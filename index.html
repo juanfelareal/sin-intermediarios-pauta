@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrategia de Pauta UGC — Sin Intermediarios x LA REAL</title>
+
+    <meta property="og:title" content="Estrategia de Pauta UGC — Sin Intermediarios x LA REAL">
+    <meta property="og:description" content="Test de ángulos con creadores UGC para escalar en el siguiente mes">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="logo-la-real.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg: #F5F0EB; --ink: #14201c; --muted: #6b7280;
+            --line: rgba(13,27,42,0.1); --green: #16a34a; --navy: #0D1B2A; --card: #ffffff;
+            --orange: #F59E0B;
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+        .page { max-width: 860px; margin: 0 auto; padding: 64px 40px 80px; }
+
+        /* Header */
+        .doc-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 28px; border-bottom: 1px solid var(--line); margin-bottom: 44px; }
+        .doc-head img.lareal { height: 26px; filter: brightness(0); opacity: 0.9; }
+        .doc-head .client-name { font-size: 18px; font-weight: 800; letter-spacing: -0.5px; color: var(--ink); }
+        .doc-meta { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); text-align: right; }
+        .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 16px; }
+        h1 { font-size: 42px; font-weight: 900; letter-spacing: -1.8px; line-height: 1.08; margin-bottom: 18px; max-width: 740px; }
+        .lede { font-size: 18px; color: #374151; max-width: 680px; font-weight: 400; }
+
+        /* Secciones */
+        section { margin-top: 52px; }
+        h2 { font-size: 13px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--navy); margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+        p { font-size: 16px; color: #374151; margin-bottom: 14px; }
+        p strong { color: var(--ink); font-weight: 700; }
+
+        /* note (callout) */
+        .note { font-size: 14.5px; color: var(--muted); background: rgba(22,163,74,0.06); border-left: 3px solid var(--green); padding: 14px 18px; border-radius: 0 8px 8px 0; margin-top: 16px; }
+        .note strong { color: var(--green); }
+        .note-warning { background: #FEF3C7; border-left-color: #F59E0B; color: #92400E; }
+        .note-warning strong { color: #78350F; }
+
+        /* Summary grid */
+        .summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
+        .summary-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 18px; text-align: center; }
+        .summary-icon { font-size: 28px; margin-bottom: 10px; }
+        .summary-num { font-size: 32px; font-weight: 900; letter-spacing: -1px; color: var(--ink); margin-bottom: 4px; }
+        .summary-label { font-size: 13px; font-weight: 500; color: var(--muted); line-height: 1.3; }
+        .summary-sub { font-size: 11px; color: var(--green); font-weight: 600; margin-top: 4px; }
+
+        /* Angle cards */
+        .angle-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-top: 20px; overflow: hidden; }
+        .angle-header { background: var(--navy); color: #fff; padding: 16px 24px; display: flex; align-items: center; gap: 14px; }
+        .angle-num { width: 32px; height: 32px; background: rgba(255,255,255,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0; }
+        .angle-title { font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+        .angle-content { padding: 24px; }
+        .angle-desc { font-size: 15px; color: #374151; line-height: 1.7; margin-bottom: 16px; }
+        .angle-examples { background: var(--bg); border-radius: 10px; padding: 16px 20px; }
+        .angle-examples-title { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+        .angle-examples ul { list-style: none; }
+        .angle-examples li { font-size: 14px; color: var(--ink); padding: 6px 0; padding-left: 20px; position: relative; }
+        .angle-examples li::before { content: '→'; position: absolute; left: 0; color: var(--green); font-weight: 600; }
+
+        /* Structure table */
+        .structure { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 20px; }
+        .structure-row { display: flex; border-bottom: 1px solid var(--line); }
+        .structure-row:last-child { border-bottom: none; }
+        .structure-label { width: 180px; flex-shrink: 0; background: var(--bg); padding: 16px 20px; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; }
+        .structure-value { flex: 1; padding: 16px 20px; font-size: 14px; color: var(--ink); }
+        .structure-value strong { font-weight: 700; }
+        .structure-value code { background: #E5E7EB; padding: 3px 8px; border-radius: 4px; font-family: 'SF Mono', 'Consolas', monospace; font-size: 13px; }
+
+        /* Naming convention */
+        .naming { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-top: 20px; }
+        .naming-item { margin-bottom: 16px; }
+        .naming-item:last-child { margin-bottom: 0; }
+        .naming-level { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+        .naming-format { font-size: 15px; font-weight: 600; color: var(--ink); background: var(--bg); padding: 12px 16px; border-radius: 8px; font-family: 'SF Mono', 'Consolas', monospace; }
+        .naming-example { font-size: 13px; color: var(--muted); margin-top: 6px; font-style: italic; }
+
+        /* Audience box */
+        .audience-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; }
+        .audience-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+        .audience-title { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; }
+        .audience-content { font-size: 14px; color: var(--ink); line-height: 1.6; }
+        .audience-content strong { font-weight: 700; }
+        .exclude-tag { display: inline-block; background: #FEE2E2; color: #991B1B; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 50px; margin-top: 8px; margin-right: 6px; }
+
+        /* URL box */
+        .url-box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 20px; }
+        .url-rule { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line); }
+        .url-rule:last-child { border-bottom: none; }
+        .url-condition { font-size: 14px; color: var(--muted); flex: 1; }
+        .url-destination { font-size: 14px; font-weight: 700; color: var(--ink); }
+        .url-arrow { color: var(--green); font-weight: 600; }
+
+        /* Steps list */
+        .steps { display: grid; gap: 12px; margin-top: 20px; }
+        .step { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+        .step-num { flex-shrink: 0; width: 28px; height: 28px; background: #DCFCE7; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #166534; }
+        .step-content { flex: 1; }
+        .step-title { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+        .step-desc { font-size: 14px; color: #4b5563; line-height: 1.5; }
+
+        /* Cierre */
+        .next { margin-top: 56px; background: var(--navy); color: #fff; border-radius: 18px; padding: 40px 40px; }
+        .next h2 { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.12); }
+        .next p { color: #cbd5e1; }
+        .cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; background: var(--green); color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 13px 24px; border-radius: 50px; transition: opacity 0.2s ease; }
+        .cta:hover { opacity: 0.9; }
+        .cta svg { width: 18px; height: 18px; }
+        .foot { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        .foot img { height: 16px; opacity: 0.7; vertical-align: middle; filter: brightness(0); }
+
+        /* Responsive */
+        @media (max-width: 720px) {
+            .page { padding: 40px 22px 60px; }
+            .doc-head { flex-direction: column; align-items: flex-start; gap: 14px; }
+            .doc-meta { text-align: left; }
+            h1 { font-size: 30px; letter-spacing: -1px; }
+            .lede { font-size: 16px; }
+            .summary { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+            .summary-num { font-size: 26px; }
+            .structure-row { flex-direction: column; }
+            .structure-label { width: 100%; padding: 12px 20px; }
+            .audience-grid { grid-template-columns: 1fr; }
+            .next { padding: 30px 24px; }
+        }
+        @media print {
+            body { background: #fff; }
+            .page { max-width: 100%; padding: 24px; }
+            .angle-card, .step, .naming, .structure { box-shadow: none; }
+            .cta { display: none; }
+            section { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+
+        <!-- ===== HEADER ===== -->
+        <header class="doc-head">
+            <div style="display:flex;align-items:center;gap:16px;">
+                <span class="client-name">SIN INTERMEDIARIOS</span>
+                <span style="color:#cbd5e1;font-weight:300;">&times;</span>
+                <img class="lareal" src="logo-la-real.png" alt="LA REAL">
+            </div>
+            <div class="doc-meta">Estrategia · Pauta UGC<br>Julio 2026</div>
+        </header>
+
+        <!-- ===== TÍTULO ===== -->
+        <div class="eyebrow">Test de ángulos</div>
+        <h1>Estrategia de pauta para videos de creadores UGC</h1>
+        <p class="lede">Antes de escalar el despliegue de creadores, necesitamos data real sobre qué ángulos conectan mejor con audiencia fría. Esta campaña nos da esa respuesta.</p>
+
+        <!-- ===== RESUMEN ===== -->
+        <section>
+            <h2>Lo que vamos a probar</h2>
+            <div class="summary">
+                <div class="summary-card">
+                    <div class="summary-icon">🎯</div>
+                    <div class="summary-num">4</div>
+                    <div class="summary-label">Ángulos diferentes</div>
+                    <div class="summary-sub">1 conjunto por ángulo</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">🎬</div>
+                    <div class="summary-num">1</div>
+                    <div class="summary-label">Campaña única</div>
+                    <div class="summary-sub">Estructura ABO</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">❄️</div>
+                    <div class="summary-num">Cold</div>
+                    <div class="summary-label">Audiencia fría</div>
+                    <div class="summary-sub">Sin remarketing</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">📍</div>
+                    <div class="summary-num">5</div>
+                    <div class="summary-label">Ciudades principales</div>
+                    <div class="summary-sub">Mayor volumen</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LOS 4 ÁNGULOS ===== -->
+        <section>
+            <h2>Los 4 ángulos a testear</h2>
+            <p>Cada ángulo representa una hipótesis sobre qué tipo de contenido conecta mejor con personas que aún no conocen la marca.</p>
+
+            <!-- Ángulo 1 -->
+            <div class="angle-card">
+                <div class="angle-header">
+                    <div class="angle-num">1</div>
+                    <div class="angle-title">Validadores profesionales</div>
+                </div>
+                <div class="angle-content">
+                    <p class="angle-desc">
+                        Contenido creado por <strong>coaches, nutricionistas y médicos</strong> que validan la calidad del producto desde su expertise profesional. Aporta autoridad y confianza técnica.
+                    </p>
+                    <div class="angle-examples">
+                        <div class="angle-examples-title">Ejemplos de contenido</div>
+                        <ul>
+                            <li>"Como nutricionista, esto es lo que busco en una creatina..."</li>
+                            <li>"La diferencia entre creatina de calidad y la que te venden en el gym"</li>
+                            <li>"Por qué recomiendo Sin Intermediarios a mis clientes"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ángulo 2 -->
+            <div class="angle-card">
+                <div class="angle-header">
+                    <div class="angle-num">2</div>
+                    <div class="angle-title">Rutina real</div>
+                </div>
+                <div class="angle-content">
+                    <p class="angle-desc">
+                        Creadores con <strong>vida común y corriente</strong> que entrenan todos los días y muestran cómo Sin Intermediarios encaja naturalmente en su rutina. Relatable y aspiracional sin ser inalcanzable.
+                    </p>
+                    <div class="angle-examples">
+                        <div class="angle-examples-title">Ejemplos de contenido</div>
+                        <ul>
+                            <li>"Mi rutina de mañana antes del gym" (GRWM fitness)</li>
+                            <li>"Lo que tomo antes y después de entrenar"</li>
+                            <li>"Un día normal entrenando y suplementándome"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ángulo 3 -->
+            <div class="angle-card">
+                <div class="angle-header">
+                    <div class="angle-num">3</div>
+                    <div class="angle-title">Historia de consistencia</div>
+                </div>
+                <div class="angle-content">
+                    <p class="angle-desc">
+                        Creadores con <strong>transformación física documentada</strong> donde se ven resultados reales a lo largo del tiempo. Prueba social fuerte con antes/después o journey completo.
+                    </p>
+                    <div class="angle-examples">
+                        <div class="angle-examples-title">Ejemplos de contenido</div>
+                        <ul>
+                            <li>"6 meses siendo consistente — esto es lo que cambió"</li>
+                            <li>"Mi progreso desde que empecé a suplementarme bien"</li>
+                            <li>"El secreto no es el suplemento, es la consistencia (pero ayuda)"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ángulo 4 -->
+            <div class="angle-card">
+                <div class="angle-header">
+                    <div class="angle-num">4</div>
+                    <div class="angle-title">Preguntas retadoras</div>
+                </div>
+                <div class="angle-content">
+                    <p class="angle-desc">
+                        Videos que <strong>cuestionan al mercado</strong> y hacen pensar al espectador sobre lo que realmente está pagando. Diferenciación directa por precio y transparencia.
+                    </p>
+                    <div class="angle-examples">
+                        <div class="angle-examples-title">Ejemplos de contenido</div>
+                        <ul>
+                            <li>"¿Cuánto de lo que pagas por tu creatina es producto y cuánto es publicidad?"</li>
+                            <li>"Por qué tu suplemento cuesta el doble de lo que debería"</li>
+                            <li>"Sin Intermediarios está hasta 60% por debajo del mercado — así es como lo hacen"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ESTRUCTURA DE CAMPAÑA ===== -->
+        <section>
+            <h2>Estructura de campaña</h2>
+            <p>Una sola campaña con presupuesto a nivel de conjunto de anuncios (ABO) para controlar inversión por ángulo.</p>
+
+            <div class="structure">
+                <div class="structure-row">
+                    <div class="structure-label">Tipo de campaña</div>
+                    <div class="structure-value"><strong>ABO</strong> — Presupuesto por conjunto de anuncios (no CBO)</div>
+                </div>
+                <div class="structure-row">
+                    <div class="structure-label">Objetivo</div>
+                    <div class="structure-value"><strong>Ventas</strong> o <strong>Tráfico</strong> según volumen deseado</div>
+                </div>
+                <div class="structure-row">
+                    <div class="structure-label">Conjuntos</div>
+                    <div class="structure-value"><strong>4 conjuntos</strong> — Uno por cada ángulo</div>
+                </div>
+                <div class="structure-row">
+                    <div class="structure-label">Anuncios</div>
+                    <div class="structure-value"><strong>Múltiples videos por conjunto</strong> — Cada creador = 1 anuncio</div>
+                </div>
+            </div>
+
+            <div class="note">
+                <strong>💡 Por qué ABO:</strong> Queremos controlar cuánto invertimos en cada ángulo para tener data comparable. Con CBO, Meta podría concentrar todo el presupuesto en un solo conjunto antes de que los demás tengan oportunidad de aprender.
+            </div>
+        </section>
+
+        <!-- ===== AUDIENCIA ===== -->
+        <section>
+            <h2>Segmentación</h2>
+            <p>Audiencia fría en ciudades con mayor volumen de conversión.</p>
+
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-title">Ubicación</div>
+                    <div class="audience-content">
+                        <strong>Solo ciudades principales:</strong><br>
+                        Bogotá, Medellín, Cali, Envigado, Manizales
+                    </div>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-title">Audiencia</div>
+                    <div class="audience-content">
+                        <strong>Cold only</strong> — Personas nuevas<br><br>
+                        <span class="exclude-tag">Excluir</span> Interactores IG 180d<br>
+                        <span class="exclude-tag">Excluir</span> Visitantes web 180d
+                    </div>
+                </div>
+            </div>
+
+            <div class="note">
+                <strong>💡 Por qué cold only:</strong> El objetivo es medir qué ángulo atrae mejor a personas que no conocen la marca. Si incluimos remarketing, los resultados estarían sesgados por audiencias que ya confían en Sin Intermediarios.
+            </div>
+        </section>
+
+        <!-- ===== NOMBRAMIENTO ===== -->
+        <section>
+            <h2>Convención de nombres</h2>
+            <p>Nomenclatura consistente para identificar fácilmente cada elemento en el Ads Manager.</p>
+
+            <div class="naming">
+                <div class="naming-item">
+                    <div class="naming-level">Campaña</div>
+                    <div class="naming-format">[Fecha] - Creadores UGC - ABO</div>
+                    <div class="naming-example">Ej: Jul 2026 - Creadores UGC - ABO</div>
+                </div>
+                <div class="naming-item">
+                    <div class="naming-level">Conjunto de anuncios</div>
+                    <div class="naming-format">[Ángulo] - Ciudades principales - Cold only</div>
+                    <div class="naming-example">Ej: Validadores profesionales - Ciudades principales - Cold only</div>
+                </div>
+                <div class="naming-item">
+                    <div class="naming-level">Anuncio</div>
+                    <div class="naming-format">Video - [Nombre del creador]</div>
+                    <div class="naming-example">Ej: Video - Camila Nutricionista</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== URLs ===== -->
+        <section>
+            <h2>URLs de destino</h2>
+            <p>Depende del contenido del video:</p>
+
+            <div class="url-box">
+                <div class="url-rule">
+                    <span class="url-condition">Si el video habla de un <strong>producto específico</strong> (ej: creatina)</span>
+                    <span class="url-arrow">→</span>
+                    <span class="url-destination">PDP del producto</span>
+                </div>
+                <div class="url-rule">
+                    <span class="url-condition">Si el video es <strong>general</strong> sobre la marca o suplementación</span>
+                    <span class="url-arrow">→</span>
+                    <span class="url-destination">Home</span>
+                </div>
+            </div>
+
+            <div class="note">
+                <strong>✓ Ambas opciones convierten bien</strong> en campañas anteriores. La clave es que el destino sea coherente con lo que el video promete.
+            </div>
+        </section>
+
+        <!-- ===== QUÉ VAMOS A MEDIR ===== -->
+        <section>
+            <h2>Qué vamos a medir</h2>
+            <p>Al final del test, comparamos los 4 ángulos en estas métricas:</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-content">
+                        <div class="step-title">CPM y CTR</div>
+                        <div class="step-desc">¿Cuál ángulo genera más interés inicial? ¿Cuál tiene mejor costo por impresión?</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-content">
+                        <div class="step-title">CPC y tráfico al sitio</div>
+                        <div class="step-desc">¿Cuál ángulo lleva más gente al sitio a menor costo?</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-content">
+                        <div class="step-title">Conversiones y CPA</div>
+                        <div class="step-desc">¿Cuál ángulo genera ventas? ¿A qué costo por adquisición?</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div class="step-content">
+                        <div class="step-title">ROAS por ángulo</div>
+                        <div class="step-desc">¿Cuál ángulo es más rentable? Este dato define dónde escalamos.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SIGUIENTE PASO ===== -->
+        <section>
+            <h2>Siguiente paso</h2>
+            <p>Con los resultados de este test:</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">→</div>
+                    <div class="step-content">
+                        <div class="step-title">Identificamos el ángulo ganador</div>
+                        <div class="step-desc">El que mejor combine CTR, conversiones y ROAS.</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">→</div>
+                    <div class="step-content">
+                        <div class="step-title">Escalamos con más creadores en ese ángulo</div>
+                        <div class="step-desc">Duplicamos producción del ángulo que funciona.</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">→</div>
+                    <div class="step-content">
+                        <div class="step-title">Descartamos o iteramos los que no funcionan</div>
+                        <div class="step-desc">Si un ángulo no conecta, lo pausamos o lo reformulamos.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CIERRE ===== -->
+        <div class="next">
+            <h2>¿Listos para lanzar?</h2>
+            <p>Si esta estructura les hace sentido, confirmamos los videos disponibles y montamos la campaña.</p>
+            <a class="cta" href="https://wa.me/573043148428?text=Hola%20Juanfe%2C%20queremos%20hablar%20sobre%20la%20estrategia%20de%20pauta%20UGC%20para%20Sin%20Intermediarios" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Hablemos por WhatsApp
+            </a>
+        </div>
+
+        <div class="foot">
+            <span>Preparado por <img src="logo-la-real.png" alt="LA REAL"> LA REAL — Agencia digital</span>
+            <span>juanfe@larealmarketing.com</span>
+        </div>
+
+    </div>
+</body>
+</html>
